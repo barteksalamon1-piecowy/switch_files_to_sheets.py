@@ -1,0 +1,25 @@
+Switch#show mac address-table
+
+          Mac Address Table
+-------------------------------------------
+
+Vlan    Mac Address       Type        Ports
+----    -----------       --------    -----
+   1    0011.2233.4401    STATIC      Gi0/1
+   1    0050.56a0.1234    DYNAMIC     Fa0/1
+   1    0050.56a0.5678    DYNAMIC     Fa0/2
+   1    a4c3.f047.1a2b    DYNAMIC     Fa0/3
+   1    b8ac.6f23.9c4d    DYNAMIC     Fa0/5
+   1    001a.a0f3.c2e1    DYNAMIC     Fa0/8
+   1    001b.d4e5.f601    STATIC      Gi0/2
+  10    0800.27ab.cdef    DYNAMIC     Fa0/11
+  10    fc15.b452.8e3f    DYNAMIC     Fa0/12
+  20    0011.2233.4402    STATIC      Gi0/1
+  20    c8b3.73d1.44aa    DYNAMIC     Fa0/21
+  20    d4be.d9f0.11cc    DYNAMIC     Fa0/22
+  99    0019.e8f3.aa01    DYNAMIC     Gi0/2
+  99    0021.5cde.bb34    DYNAMIC     Gi0/2
+
+Total Mac Addresses for this criterion: 14
+
+Switch#

@@ -1,0 +1,4 @@
+klucz_api.json
+*.json
+.env
+__pycache__/
